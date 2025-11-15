@@ -1,0 +1,70 @@
+/* Clean, safe CSS. No Python-style comments. */
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f9fc;
+  color: #111;
+}
+
+.container {
+  /* Proper CSS comment */
+  max-width: 820px;
+  margin: 48px auto;
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 10px;
+  /* Use clear rgba notation with spaces to avoid parser issues */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  margin-top: 0;
+}
+
+.file-label {
+  display: inline-block;
+  padding: 10px 16px;
+  background: #007bff;
+  color: #ffffff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.file-label input {
+  display: none;
+}
+
+.summary-options {
+  margin: 12px 0;
+}
+
+.summary-options label {
+  margin-right: 14px;
+}
+
+#submitBtn {
+  padding: 10px 16px;
+  border: none;
+  background: #28a745;
+  color: #ffffff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#status.hidden {
+  display: none;
+}
+
+.preview {
+  background: #f1f5f9;
+  padding: 12px;
+  border-radius: 6px;
+  max-height: 220px;
+  overflow: auto;
+}
+
+.summary {
+  background: #fbfbfb;
+  padding: 14px;
+  border-radius: 6px;
+  min-height: 80px;
+}

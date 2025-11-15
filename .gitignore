@@ -1,0 +1,29 @@
+# Virtual env
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Django DB & media
+db.sqlite3
+media/
+
+# Hugging Face / caches
+.cache/
+huggingface_hub/
+
+# Editor / OS
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
+*.egg-info
